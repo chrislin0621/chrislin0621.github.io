@@ -4,7 +4,7 @@ window.SITE_DATA = {
     language: "en",
     title: "Xiao Lin ｜ 林啸",
     description: "[你的姓名] 的个人学术主页：研究方向、论文、教育背景与科研经历。",
-    lastUpdated: "2026-11-25",
+    lastUpdated: "2026-11-30",
   },
 
   profile: {
@@ -54,6 +54,7 @@ window.SITE_DATA = {
   },
 
   news: [
+    { date: "2026-10", text: "We released [RynnUnify](https://alibaba-damo-academy.github.io/RynnUnify.github.io/), a unified embodied model for understanding, visual planning, and robot control.", placeholder: false },
     // { date: "2026-09-23", text: "Two Papers were accepted by **NeurIPS 2026**.", placeholder: false },
     { date: "2026-09-23", text: "Two Papers were accepted by **NeurIPS 2026**.", placeholder: false },
     { date: "2026-07-16", text: "We released [RynnBrain1.1](https://alibaba-damo-academy.github.io/RynnBrain/), the next version of our embodied foundation models.", placeholder: false },
@@ -86,8 +87,19 @@ window.SITE_DATA = {
       selected: true,
     },
     {
+      title: "RynnUnify: Towards Unified Embodied Brain",
+      authors: "**RynnBot-Team**. Core Contributor",
+      venue: "Technical report, ArXiv:2610.32965",
+      image: "assets/images/rynnunify-overview.png",
+      imageAlt: "Figure 1: RynnUnify overview of embodied understanding, visual planning, agentic reasoning, and robot control",
+      badge: "Tech report · 2026",
+      links: [{ label: "Paper", url: "https://arxiv.org/abs/2610.32965" }, { label: "Code", url: "https://github.com/alibaba-damo-academy/RynnUnify" }, { label: "Project", url: "https://alibaba-damo-academy.github.io/RynnUnify.github.io/" }],
+      placeholder: false,
+      selected: true,
+    },
+    {
       title: "RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model",
-      authors: "**RynnBrain-Team**. Core Contributor",
+      authors: "**RynnBot-Team**. Core Contributor",
       venue: "Technical report, ArXiv:2607.17977",
       // description: "简要描述论文的核心想法及结果，让读者快速理解这项工作的价值。",
       image: "assets/images/rynnbrain-11.png",
@@ -101,7 +113,7 @@ window.SITE_DATA = {
     },
     {
       title: "RynnBrain: Open Embodied Foundation Models",
-      authors: "**RynnBrain-Team**. Contributor",
+      authors: "**RynnBot-Team**. Contributor",
       venue: "Technical report, ArXiv:2602.14979",
       // description: "第二篇论文占位。复制整个条目即可增加论文，不需要修改页面布局。",
       image: "assets/images/rynn1.png",
