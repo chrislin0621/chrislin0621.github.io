@@ -39,8 +39,7 @@ window.SITE_DATA = {
       "I am a Ph.D. student at Tongji University, advised by Prof. [Qijun Chen](https://scholar.google.com/citations?user=KY3DF9kAAAAJ&hl=en) and Prof. [Feng Lin](https://scholar.google.com/citations?user=dk_xvMcAAAAJ&hl=en) (**IEEE Fellow**). \
       Before that, I received a B.Eng. in Automation from Tongji University in 2021.",
       
-      "In 2026, I have been interning at **JD Future Acadamy**, working with [Ronghao Dang](http://rh-dang.com/) and [Zhili Liu](https://capricious-liu.github.io/), \
-      supervised by [Tong He](https://tonghe90.github.io/) and [Jiangmiao Pang](https://oceanpang.github.io/). \
+      "In 2026, I have been interning at **JD Future Acadamy**, working with [Ronghao Dang](http://rh-dang.com/) and [Zhili Liu](https://capricious-liu.github.io/). \
       Previously, I interned at **Alibaba DAMO Academy**, working with [Minghao Zhu](https://zmhh-h.github.io/), supervised by [Xin Li](https://lixin4ever.github.io/) and [Deli Zhao](https://zhaodeli.github.io/). I am deeply grateful for these valuable research experiences.",
       
       "My research interests include multimodel fundation model, self-evolving embodied agent, and agentic memory system.",
